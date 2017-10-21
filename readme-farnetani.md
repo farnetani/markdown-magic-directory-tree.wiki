@@ -1,1 +1,0 @@
-https://github.com/farnetani/markdown-magic-directory-tree/wiki/user-guide
